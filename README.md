@@ -10,6 +10,7 @@
 - Emulation Manager and ROM scanning
 - Emulator configuration
 - Custom game artwork and box art support
+<img width="2551" height="1379" alt="image" src="https://github.com/user-attachments/assets/2671627e-6970-4295-b872-ec42cc9a2c6c" />
 
 **Recommended Emulator Box Art**
 
